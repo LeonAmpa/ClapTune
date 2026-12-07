@@ -160,3 +160,7 @@ which is GPL-3.0, so the app as a whole is distributed under the same license.
 
 [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) provides the YouTube extraction. Also built on
 Media3, OkHttp, Coil and Jetpack Compose.
+
+## Contributors
+- [LeonAmpa](https://github.com/LeonAmpa) — Development
+- [EfthimisKanakis](https://github.com/EfthimisKanakis) — Concept & Idea
